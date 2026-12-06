@@ -1,0 +1,418 @@
+prompt,label
+Hi there!,easy
+"Good morning, how is it going?",easy
+"Hey, what's up?",easy
+Thanks a lot for your help,easy
+Good night!,easy
+How are you today?,easy
+Nice to meet you,easy
+"Hello, can you hear me?",easy
+Are you there?,easy
+Have a nice day,easy
+"Hello! I hope you are doing well today and that the weather is nice where you are, I just wanted to say hi",easy
+"I was wondering if you could tell me what the capital city of Canada is, because I forgot it",easy
+What is the capital of Australia?,easy
+Who wrote the novel Don Quixote?,easy
+When did World War II end?,easy
+How many days are in a leap year?,easy
+What is the tallest mountain in the world?,easy
+Who painted the Mona Lisa?,easy
+What is the boiling point of water in Celsius?,easy
+How many continents are there?,easy
+What currency does Japan use?,easy
+Which planet is closest to the sun?,easy
+What language do they speak in Brazil?,easy
+Who was the first person on the moon?,easy
+What is the largest ocean?,easy
+How many legs does a spider have?,easy
+Define the word ephemeral,easy
+What does serendipity mean?,easy
+What is a synonym for happy?,easy
+Give me an antonym for brave,easy
+What is the plural of mouse?,easy
+How do you spell necessary?,easy
+Define inflation in one sentence.,easy
+Translate 'good evening' into Spanish,easy
+How do you say thank you in Japanese?,easy
+Translate 'I am hungry' to French,easy
+What is 'cat' in German?,easy
+Translate 'see you tomorrow' into Arabic,easy
+How do you say hello in Italian?,easy
+Convert 5 kilometers to miles,easy
+What is 15 plus 27?,easy
+What is 20 percent of 50?,easy
+How many minutes are in three hours?,easy
+Convert 100 Fahrenheit to Celsius,easy
+What is 9 times 8?,easy
+Is a tomato a fruit?,easy
+Is the sun a star?,easy
+Can dogs eat chocolate?,easy
+Is Paris in France?,easy
+Tell me a short joke,easy
+Tell me a joke about programmers,easy
+Give me a random number between 1 and 10,easy
+Name three primary colors,easy
+List the days of the week,easy
+Suggest a name for a cat,easy
+Fix the grammar in this sentence: She go to school yesterday.,easy
+Can you prove you are a robot?,easy
+What time zone is Tunisia in?,easy
+Write a polite email to my teacher asking for an extension on my assignment,medium
+Summarize the main causes of the French Revolution in a paragraph,medium
+Explain how vaccines work in simple terms,medium
+Give me a 3-day itinerary for Rome on a small budget,medium
+Write a short blog post about the benefits of drinking water,medium
+What are the pros and cons of working from home?,medium
+Draft a cover letter for a junior marketing position,medium
+Explain the difference between weather and climate,medium
+Create a weekly study plan for my exams,medium
+Rewrite this sentence to sound more professional: I need the report asap,medium
+Suggest a vegetarian dinner recipe with chickpeas and rice,medium
+Write meeting notes for a team discussion about the project deadline,medium
+Explain what inflation is and how it affects savings,medium
+Describe the main differences between cats and dogs as pets,medium
+Write a product description for a reusable water bottle,medium
+Give me five tips for a job interview with a short explanation of each,medium
+Summarize the plot of Romeo and Juliet,medium
+How does photosynthesis work?,medium
+Write a thank-you note to a colleague who helped me with a presentation,medium
+Compare renting and buying a house,medium
+Explain how a bill becomes a law,medium
+Outline an essay about climate change,medium
+Write a short story about a lost robot in 150 words,medium
+What are the main differences between Python and JavaScript?,medium
+Help me write a LinkedIn summary for a computer science student,medium
+Explain the causes of the 2008 financial crisis,medium
+"Write a speech for my sister's wedding, about two minutes long",medium
+Create a workout plan for beginners three days a week,medium
+Paraphrase this in simpler words: The proliferation of digital technologies has fundamentally altered how people communicate.,medium
+Write an agenda for a one-hour project kickoff meeting,medium
+Explain how the stock market works to a teenager,medium
+Give me ideas for a birthday party for a ten year old,medium
+Summarize the benefits and risks of electric cars,medium
+Write a complaint email to an airline about lost luggage,medium
+What should I consider when choosing a laptop for university?,medium
+Explain what machine learning is to someone with no technical background,medium
+Translate this paragraph into formal French: We are pleased to inform you that your application has been received and will be reviewed shortly.,medium
+Describe the water cycle step by step,medium
+"Give me feedback on this opening line of my essay: Since the dawn of time, humans have wondered about the stars.",medium
+Plan a monthly budget for a student who earns 400 dinars per month,medium
+Explain the rules of chess to a beginner,medium
+Write a persuasive paragraph about recycling,medium
+What are the symptoms of the flu and when should I see a doctor?,medium
+How do I prepare for a presentation in front of 100 people?,medium
+Write a short poem about autumn,medium
+Explain how a company can implement a recycling program,medium
+How do I implement a new habit of reading every day?,medium
+How do I fix a flat bike tire?,medium
+Plan a 3-day trip to Rome for two people on a small budget,medium
+Design a poster layout for a school science fair and explain your choices,medium
+Solve x^2 - 5x + 6 = 0,medium
+What is the difference between a virus and a bacterium?,medium
+Give me a summary of the main ideas of stoicism,medium
+Write an email to my landlord about a broken heater and ask for a fast repair,medium
+Why did the Roman Empire fall? Give me the main reasons,medium
+Explain how electric cars compare with petrol cars in running costs,medium
+Write a Python function that checks whether a string is a palindrome and explain its time complexity,hard
+"Implement a binary search tree in Java with insert, delete and search",hard
+Prove that there are infinitely many prime numbers,hard
+Derive the formula for the sum of the first n squares using induction,hard
+"Find the eigenvalues of the matrix [[2,1],[1,2]] and explain each step",hard
+Solve the differential equation dy/dx = 3y with y(0) = 2,hard
+Compute the integral of x^2 e^x dx and show your work,hard
+Design a scalable architecture for a ride sharing app that handles one million users,hard
+Debug this code: for i in range(10) print(i),hard
+My for loop never stops: while i < 10: print(i). Fix it,hard
+"Why does my React component re-render every time the state changes? Here is the code: const [n, setN] = useState(0);",hard
+Write a SQL query that returns the top 3 customers by total order amount for each country,hard
+Explain how Dijkstra's algorithm differs from A* and when each one is better,hard
+Optimize this function that finds duplicates in an array of one million numbers,hard
+Write a regular expression that validates email addresses and explain each part,hard
+Implement quicksort in C and analyze the worst case,hard
+Explain the CAP theorem and how it affects the design of a distributed database,hard
+"Design a database schema for a hospital with patients, doctors and appointments",hard
+Solve x^2 - 5x + 6 = 0 and then find the minimum of f(x) = x^2 - 5x + 6,hard
+A train leaves at 3pm at 60 km/h and another leaves at 4pm at 80 km/h on the same track. When does the second catch up? Show every step.,hard
+Write a unit test suite for a function that parses dates,hard
+Refactor this class to follow the single responsibility principle,hard
+Explain how backpropagation works and derive the gradient for a two layer network,hard
+Write a multithreaded web scraper in Python that respects rate limits,hard
+"Compare the time complexity of merge sort, heap sort and quicksort and explain which to use for linked lists",hard
+Write a Dockerfile and a docker-compose file for a Flask app with a Postgres database,hard
+Analyze the trade-offs between microservices and a monolith for a startup with five engineers,hard
+Prove that the square root of 3 is irrational,hard
+Calculate the probability of getting at least two sixes in five rolls of a die and show your work,hard
+Write a recursive function to generate all permutations of a list,hard
+Explain the difference between a mutex and a semaphore with a code example,hard
+Implement an LRU cache in Python with O(1) operations,hard
+Write a bash script that backs up a folder every night and deletes backups older than 7 days,hard
+Find the bug in this SQL: SELECT name FROM users WHERE age > 18 GROUP BY;,hard
+Design a rate limiter for an API and explain the algorithm,hard
+Derive the normal equations for linear regression,hard
+Explain gradient descent and write it from scratch with numpy,hard
+Write a C program that reads a file and counts the frequency of each word,hard
+Show that the series sum of 1/n^2 converges,hard
+How can I create a deadlock between two threads in Java and then fix it?,hard
+Create a state machine for an order processing system and implement it in TypeScript,hard
+Solve the knapsack problem with dynamic programming and explain the recurrence,hard
+"Review my architecture: a React frontend, a Node API, Redis for sessions and Postgres. What bottlenecks appear at 10k requests per second?",hard
+Convert this nested loop to a vectorized numpy expression,hard
+Write a function that detects cycles in a directed graph and prove that it is correct,hard
+"What is the time complexity of inserting into a hash table with chaining, and what happens when the load factor grows?",hard
+"Write a Python script that reads a CSV file, cleans missing values and trains a random forest classifier",hard
+Explain how a Kalman filter works and implement one for tracking a moving object,hard
+"First explain what a transformer is, then write the attention formula, then implement it in PyTorch",hard
+Why does this recursion crash with a stack overflow? def f(n): return f(n+1),hard
+Find all integer solutions of x^2 + y^2 = 25 and justify that you found them all,hard
+Write a program in C that implements a linked list with insert and delete,hard
+Estimate the number of piano tuners in a city of two million people and explain each assumption step by step,hard
+"Bonjour, comment ça va ?",easy
+Salut !,easy
+Merci beaucoup pour ton aide,easy
+Quelle est la capitale de la Tunisie ?,easy
+Qui a écrit Les Misérables ?,easy
+Comment dit-on merci en anglais ?,easy
+Combien font 12 fois 5 ?,easy
+Quel est le plus grand pays du monde ?,easy
+Traduis 'bonne nuit' en espagnol,easy
+Quelle est la couleur du ciel ?,easy
+"Hello again, nice to see you",easy
+Good afternoon,easy
+What's your name?,easy
+Can you help me?,easy
+"Thank you, that was helpful",easy
+Goodbye and take care,easy
+What is the capital of Tunisia?,easy
+What is the capital of Brazil?,easy
+Who discovered penicillin?,easy
+What year did the Berlin Wall fall?,easy
+What is the chemical symbol for gold?,easy
+How many hours are in a week?,easy
+Name the planets of the solar system,easy
+What does AI stand for?,easy
+What is the opposite of cold?,easy
+What does HTML stand for?,easy
+What does CPU stand for?,easy
+What is the file extension for Python files?,easy
+Is Python a programming language?,easy
+Who created the Linux kernel?,easy
+Is 17 a prime number?,easy
+What is the square root of 81?,easy
+What is 7 squared?,easy
+How many grams are in a kilogram?,easy
+What color do you get by mixing blue and yellow?,easy
+How many seconds are in a minute?,easy
+What is the freezing point of water in Fahrenheit?,easy
+How do you say good luck in Spanish?,easy
+Translate 'where is the bathroom' into German,easy
+Translate 'I love music' into Italian,easy
+How do you say goodbye in Arabic?,easy
+What is 'dog' in French?,easy
+Translate 'happy birthday' into Portuguese,easy
+What is the past tense of 'run'?,easy
+How do you spell 'definitely'?,easy
+What is a synonym for big?,easy
+Define the word 'ubiquitous',easy
+What does 'carpe diem' mean?,easy
+Give me a word that rhymes with cat,easy
+What is the abbreviation for kilometer?,easy
+Convert 3 hours to minutes,easy
+Convert 2 miles to kilometers,easy
+Convert 10 pounds to kilograms,easy
+What is half of 150?,easy
+What is 1000 minus 357?,easy
+What is 12 percent of 200?,easy
+Is the Earth round?,easy
+Is water wet?,easy
+Is Monday a weekday?,easy
+Is a whale a mammal?,easy
+Can penguins fly?,easy
+Name two countries in South America,easy
+List three fruits that are red,easy
+Tell me a fun fact about cats,easy
+Tell me a riddle,easy
+Give me a one word answer: what is the opposite of up?,easy
+Pick a number between 1 and 100,easy
+What day comes after Friday?,easy
+Which month has the fewest days?,easy
+What is the largest animal on Earth?,easy
+Say hi in five languages,easy
+Please write the word 'hello' in capital letters,easy
+Count from 1 to 10,easy
+Give me a nickname for my friend Sam,easy
+What rhymes with moon?,easy
+"Hi, I just wanted to ask a really quick question: how many days are there in February in a normal year?",easy
+"Hey there! Hope your day is going great, I only need to know what the plural of 'child' is, thanks",easy
+Fix the typo in this word: recieve,easy
+What is the meaning of the abbreviation ASAP?,easy
+What is the symbol for the euro?,easy
+Who painted Starry Night?,easy
+How many letters are in the word banana?,easy
+"Write a short bio for my LinkedIn profile, I am a second year engineering student interested in robotics",medium
+Explain what an API is in simple words,medium
+Explain how the internet works to a ten year old,medium
+Give me a packing list for a week-long trip to the mountains in winter,medium
+Write a cover email to send my CV to a startup,medium
+Summarize the key ideas of the book Atomic Habits,medium
+What are the advantages and disadvantages of nuclear energy?,medium
+Explain what blockchain is without technical jargon,medium
+"Help me plan a surprise party for my best friend, with a timeline",medium
+"Rewrite this paragraph to be shorter and clearer: Due to the fact that the weather was bad, we made the decision to postpone the event until a later date.",medium
+Write a short motivational speech for my football team before the final,medium
+Compare electric scooters and bicycles for commuting in a city,medium
+Give me a healthy meal plan for one day with around 2000 calories,medium
+Explain the difference between a stock and a bond,medium
+Describe the causes and effects of climate change in about 200 words,medium
+Write a short dialogue between a customer and a waiter in a restaurant,medium
+How can I improve my time management as a university student?,medium
+Write a LinkedIn post announcing that I finished my internship,medium
+Explain what the greenhouse effect is and why it matters,medium
+Write an apology message to a friend for missing their birthday,medium
+Explain the main differences between capitalism and socialism,medium
+Suggest five names for a small bakery and explain the idea behind each,medium
+Summarize the history of the Roman Empire in three paragraphs,medium
+What is the difference between affect and effect? Give examples,medium
+How do I write a good thesis statement for an essay about social media?,medium
+Explain how a car engine works in simple terms,medium
+Write a product review for a pair of wireless headphones,medium
+Give me tips to stay focused while studying at home,medium
+Explain what the stock exchange is and why companies go public,medium
+Write a message to my manager asking for a day off next Friday,medium
+"Describe how to make a simple tomato pasta, step by step",medium
+What are the main differences between the Python and Java programming languages for a beginner?,medium
+Explain how Wi-Fi works,medium
+What should I put in a CV when I have no work experience?,medium
+Compare three popular note-taking apps for students,medium
+Write a short essay about the importance of sleep for students,medium
+Explain the plot of Hamlet in simple English,medium
+Write a welcome message for new members of our university club,medium
+Give me advice on how to learn a new language in six months,medium
+Explain how solar panels produce electricity,medium
+What are some good questions to ask at the end of a job interview?,medium
+Write a social media caption for a photo of a sunset at the beach,medium
+Explain what GDP is and how it is measured,medium
+Describe the main features of the Renaissance period,medium
+Create a packing and budget plan for a weekend trip to Sfax,medium
+Explain the difference between a CPU and a GPU,medium
+Write a short newsletter paragraph about our hackathon,medium
+Give me a reading list of five classic novels with a sentence about each,medium
+How do vaccines get tested before they are approved?,medium
+Explain what a neural network is to a high school student,medium
+Suggest a morning routine that helps me wake up early,medium
+Write a polite message declining a job offer,medium
+Explain how the tides are caused by the moon,medium
+Draft a short announcement for a school bake sale,medium
+Summarize the advantages of learning to play a musical instrument,medium
+Describe the life cycle of a butterfly in detail,medium
+Explain what supply and demand mean with a simple example,medium
+Write a thank you email after a job interview,medium
+Explain how to prepare for an oral exam,medium
+What are the pros and cons of social media for teenagers?,medium
+Write a funny birthday message for my brother,medium
+Describe the differences between the major types of renewable energy,medium
+Give me three ideas for a science fair project and explain each briefly,medium
+Explain what cloud computing is and give some everyday examples,medium
+Write a short story opening with a mysterious letter,medium
+Help me write a list of rules for a shared student apartment,medium
+Explain how credit cards work and why interest matters,medium
+Write a short summary of the causes of World War I,medium
+Rédige un email poli pour demander un rendez-vous à mon professeur,medium
+Explique-moi en quelques phrases ce qu'est l'inflation,medium
+Donne-moi un programme d'étude pour réviser mes examens en deux semaines,medium
+Écris un court paragraphe sur l'importance du sport,medium
+Résume les causes principales de la Révolution française,medium
+Peux-tu m'aider à écrire une lettre de motivation pour un stage ?,medium
+Explique la différence entre le climat et la météo,medium
+Propose un menu équilibré pour une semaine,medium
+Écris un message de remerciement pour mon collègue,medium
+Décris les avantages et les inconvénients du télétravail,medium
+Translate this email into English and keep the polite tone: Je vous remercie pour votre réponse rapide et reste à votre disposition pour toute information complémentaire.,medium
+Explain what a recession is and how it affects ordinary people,medium
+Give feedback on this sentence from my essay: Many people thinks that technology is making us lazy.,medium
+How do airplanes stay in the air?,medium
+What is the difference between RAM and storage on a phone?,medium
+Explain how the human digestive system works,medium
+Write a Python function that merges two sorted lists into one sorted list,hard
+Implement a stack using two queues in Python,hard
+Write a JavaScript function that debounces another function and explain how it works,hard
+Implement breadth-first search on a graph represented as an adjacency list,hard
+Write a C function that reverses a linked list in place,hard
+Explain why this Java code throws a NullPointerException: String s = null; System.out.println(s.length());,hard
+Why does this Python code print the same value for every lambda? funcs = [lambda: i for i in range(3)],hard
+"My program leaks memory in C, how do I find the leak with valgrind and fix it?",hard
+Write a Python decorator that retries a function three times when it raises an exception,hard
+Implement a trie with insert and search in Python,hard
+Write a function that finds the longest common subsequence of two strings and analyze its complexity,hard
+Implement the Floyd-Warshall algorithm and explain when to use it,hard
+Write a SQL query to find employees who earn more than their managers,hard
+Design the tables and indexes for a social network that must support friend feeds,hard
+Explain how a B-tree index speeds up queries and when it hurts performance,hard
+"Write a Python script using pandas to merge two dataframes, remove outliers and plot a histogram",hard
+Explain the difference between processes and threads and write an example with Python threading,hard
+Write a Rust function that parses a CSV line without allocating new strings,hard
+How would you design a URL shortener that handles 100 million links per day?,hard
+Design a caching strategy for a news website with frequent updates and explain the invalidation logic,hard
+Explain how TCP congestion control works and compare Reno and Cubic,hard
+Write a Kubernetes deployment file for a web service with three replicas and a health check,hard
+"Compute the determinant of the matrix [[2,0,1],[1,3,2],[1,1,1]] and explain the method",hard
+Find the derivative of f(x) = x^3 * ln(x) and simplify,hard
+Integrate sin(x)^2 from 0 to pi and show the steps,hard
+Prove that the sum of the first n odd numbers equals n squared by induction,hard
+Prove that every bounded monotone sequence converges,hard
+Show that the harmonic series diverges,hard
+Find the limit of (1 + 1/n)^n as n goes to infinity and justify it,hard
+"Solve the system: 2x + y - z = 3, x - y + 2z = 1, 3x + 2y + z = 12 and explain the elimination steps",hard
+What is the probability of drawing two aces in a row from a deck without replacement? Show your reasoning,hard
+Derive the variance of a binomial distribution,hard
+A bag has 3 red and 5 blue balls. Two are drawn without replacement. What is the probability they have different colors? Explain step by step.,hard
+Derive the bias-variance decomposition of the expected squared error,hard
+Explain the difference between L1 and L2 regularization with the math and when each is better,hard
+Explain how the Adam optimizer works and write its update equations,hard
+Write the code to train a logistic regression model from scratch with numpy and explain the gradient,hard
+Explain how PCA works mathematically and implement it with numpy,hard
+"Design an A/B test for a new checkout page, including sample size and the statistical test you would use",hard
+Design a PID controller for a DC motor with transfer function 10/(s(s+2)) and tune it with Ziegler-Nichols,hard
+Find the poles of the transfer function H(s) = 1/(s^2 + 2s + 5) and determine if the system is stable,hard
+Explain how to draw the Bode plot of H(s) = 100/((s+1)(s+10)) and read the phase margin,hard
+Write an 8051 assembly routine that toggles a pin every 1 ms using Timer 0,hard
+Explain how interrupts work in an ARM Cortex-M microcontroller and write a handler for a button press in C,hard
+Write Verilog code for a 4-bit synchronous counter with reset and explain the timing,hard
+Design a finite state machine for a traffic light controller and write it in VHDL,hard
+Explain how a PLL works and derive its transfer function,hard
+"Calculate the power dissipated in a resistor network with three loops using Kirchhoff's laws, showing all equations",hard
+Explain how Kalman filtering fuses sensor data for a quadcopter attitude estimator,hard
+Implement a PID loop in C for a temperature controller with anti-windup,hard
+Solve the heat equation on a rod with fixed ends using separation of variables,hard
+Explain how the Fourier transform relates to the Laplace transform and when to use each,hard
+Compare gradient boosting and random forests for tabular data and explain the bias-variance trade-offs in detail,hard
+Write a SQL window function query to compute a 7-day moving average of daily sales per store,hard
+Why does my Docker container exit immediately after start? Here is my Dockerfile: FROM python:3.11 COPY app.py . CMD python app.py,hard
+Explain the difference between optimistic and pessimistic locking and when each causes problems,hard
+Design the data model and API for a hotel booking system that prevents double bookings,hard
+Explain how garbage collection works in the JVM and how to tune it for low latency,hard
+Write a function in Go that fetches ten URLs concurrently and returns the first successful result,hard
+Review this algorithm and tell me if it is correct: def f(a): a.sort(); return a[len(a)//2],hard
+Explain why quicksort has O(n log n) average time and derive the recurrence,hard
+Write a bash one-liner that finds the ten largest files in a directory tree and explain every flag,hard
+"Explain how HTTPS works, including the TLS handshake step by step",hard
+Describe step by step how you would migrate a monolithic database to microservices with zero downtime,hard
+Convert this recursive Fibonacci into a version that runs in linear time and explain why it is faster,hard
+Estimate how many golf balls fit in a school bus and explain every assumption and calculation,hard
+Three switches control three bulbs in another room and you may enter that room once. How do you find which switch controls which bulb? Explain your reasoning.,hard
+Write a regex that matches valid IPv4 addresses and test it on edge cases,hard
+Optimize this nested loop that computes pairwise distances for 50000 points,hard
+Explain what a race condition is and write code that triggers one in Python and then fixes it with a lock,hard
+Calculate the Fourier series of a square wave and show the first three terms,hard
+Explain the Bellman equation and implement value iteration for a small gridworld,hard
+Prove that the halting problem is undecidable,hard
+Derive the formula for the sum of a geometric series and show when it converges,hard
+Fournis une fonction Python qui calcule le plus grand diviseur commun de deux nombres et explique sa complexité,hard
+Démontre que la racine carrée de 5 est irrationnelle,hard
+Écris un programme en C qui trie un tableau avec le tri fusion,hard
+Explique comment fonctionne un asservissement PID et comment régler ses paramètres,hard
+Calcule la transformée de Laplace de f(t) = t e^(-2t) en détaillant les étapes,hard
+Conçois l'architecture d'une application de covoiturage capable de gérer un million d'utilisateurs,hard
+Pourquoi mon code Python lève une erreur IndexError ? for i in range(len(a)+1): print(a[i]),hard
+Résous l'équation différentielle y'' + 4y = 0 avec y(0)=1 et y'(0)=0,hard
+Écris une requête SQL qui donne les trois meilleurs clients par pays,hard
+Explique la différence entre un mutex et un sémaphore avec un exemple en C,hard

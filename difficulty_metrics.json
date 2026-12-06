@@ -1,0 +1,25 @@
+{
+  "train_prompts": 417,
+  "test_prompts": 27,
+  "cv_accuracy_train": 0.894,
+  "test_accuracy_ml": 1.0,
+  "test_accuracy_old_rules": 1.0,
+  "test_confusion_matrix_rows_true_cols_pred_easy_medium_hard": [
+    [
+      9,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      0
+    ],
+    [
+      0,
+      0,
+      9
+    ]
+  ],
+  "note": "Small data. Labels are our own judgement, not from a benchmark. The old rules score 1.0 on the 27 test prompts, which suggests they were written with those prompts in mind."
+}

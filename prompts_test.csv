@@ -1,0 +1,28 @@
+prompt,label
+Hello! How are you doing today?,easy
+Translate 'Where is the train station?' into French.,easy
+What is the capital city of Japan?,easy
+Define photosynthesis in one sentence.,easy
+Convert 72 degrees Fahrenheit to Celsius.,easy
+Who wrote Romeo and Juliet?,easy
+Give me three synonyms for the word 'happy'.,easy
+What year did the Apollo 11 moon landing happen?,easy
+How do you say 'thank you very much' in Spanish?,easy
+Draft a polite email to my professor asking for a two-day extension on my assignment.,medium
+Summarize the main causes of the 2008 financial crisis in bullet points.,medium
+Explain how HTTPS encryption works to a non-technical manager.,medium
+What is the difference between supervised and unsupervised machine learning?,medium
+Write a short product description for a reusable stainless steel water bottle.,medium
+Outline a 3-day travel itinerary for visiting Rome on a budget.,medium
+Paraphrase this paragraph to sound more formal and concise for a business report.,medium
+List the pros and cons of remote work for small software teams.,medium
+Describe the water cycle and why evaporation rates vary by climate.,medium
+Write a Python function using dynamic programming to solve the 0/1 knapsack problem and analyze its time complexity.,hard
+Prove by mathematical induction that the sum of the first n odd positive integers equals n^2.,hard
+Debug this SQL query that causes a Cartesian join across four tables and optimize its indexing strategy.,hard
+Design a fault-tolerant distributed rate limiter using Redis and explain how you handle race conditions.,hard
+Derive the closed-form solution for the linear first-order differential equation dy/dx + P(x)y = Q(x).,hard
+Implement Dijkstra's shortest path algorithm in C++ using a priority queue and explain worst-case space bounds.,hard
+"Provide a comprehensive analysis of how monetary policy tightening impacts sovereign debt yields, currency valuation, and corporate refinancing risk across emerging markets over a 24-month horizon.",hard
+"Compare and contrast Raft and Paxos consensus algorithms across leader election, log replication, and network partition recovery.",hard
+Refactor the following multi-threaded Python producer-consumer pipeline to eliminate deadlocks and memory leaks under high load.,hard
